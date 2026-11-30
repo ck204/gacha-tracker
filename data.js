@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-30",
   "games": [
     {
       "name": "Genshin Impact",
@@ -15,7 +15,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1793760023/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-11-30",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -43,7 +43,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1794362654/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-11-30",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -74,7 +74,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1792546330/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-11-30",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
@@ -83,11 +83,11 @@ window.GACHA_DATA =
         { "title": "v3.3 Phase 2 — Severian Lowell + Norma rerun", "characterIds": ["zzz:severian","zzz:norma"], "start": "2026-11-11", "end": "2026-12-01" }
       ],
       "upcoming": [
-        { "title": "v3.4 — Sunbringer (new Void Hunter; Signal Search)", "characterIds": ["zzz:sunbringer"], "date": "2026-12-02" },
-        { "title": "v3.4 — Robin (Honkai: Star Rail collaboration; free login reward and Signal Search)", "characterIds": ["zzz:robin"], "collab": true, "date": "2026-12-02" },
+        { "title": "v3.4 — Sunbringer (new Void Hunter; Signal Search)", "characterIds": ["zzz:sunbringer"], "date": "2026-12-02", "endDate": "2027-01-12" },
+        { "title": "v3.4 — Robin (Honkai: Star Rail collaboration; free login reward and Signal Search)", "characterIds": ["zzz:robin"], "collab": true, "date": "2026-12-02", "endDate": "2027-01-12" },
         { "title": "v3.4 — Kafka (Honkai: Star Rail collaboration; limited Signal Search after Jan 1)", "characterIds": ["zzz:kafka"], "collab": true, "date": null }
       ],
-      "notes": "Version 3.3 Phase 2 is live Nov 11–Dec 1 with Severian Lowell + Norma rerun. Phoenix retains her existing character ID (previously leaked as Pheony). Version 3.4, The Finality of the Day, launches Dec 2: Sunbringer and Robin become available from launch, with Robin also granted as a login reward. Kafka joins the limited Signal Search after Jan 1; her exact start date remains unconfirmed.",
+      "notes": "Version 3.3 Phase 2 is live Nov 11–Dec 1 with Severian Lowell + Norma rerun. Phoenix retains her existing character ID (previously leaked as Pheony). Version 3.4, The Finality of the Day, launches Dec 2: Sunbringer and Robin become available from launch and their Signal Searches run through Jan 12, with Robin also granted as a login reward. Kafka joins the limited Signal Search after Jan 1; her exact start date remains unconfirmed.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Zenless-Zone-Zero/archives/435687" },
         { "label": "Official news", "url": "https://zenless.hoyoverse.com/m/en-us/news" }
@@ -103,7 +103,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-11-30",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -131,7 +131,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1795091494/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-11-30",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
