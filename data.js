@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "games": [
     {
       "name": "Genshin Impact",
@@ -13,9 +13,9 @@ window.GACHA_DATA =
       "accent": "#4fc3f7",
       "icon": "icons/gi.jpg",
       "artwork": {
-        "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1793760023/1500x500",
+        "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1796184089/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-02",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -37,13 +37,13 @@ window.GACHA_DATA =
       "name": "Honkai: Star Rail",
       "short": "HSR",
       "characters": {"hsr:nihilux":"Aeon ★ Aha","hsr:robin-summeretto":"Robin Summeretto","hsr:hyacine":"Hyacine","hsr:rin-tohsaka":"Rin Tohsaka","hsr:gilgamesh":"Gilgamesh","hsr:aventurine-waveflair":"Aventurine Waveflair","hsr:ashveil":"Ashveil","hsr:pearl":"Pearl","hsr:evanescia":"Evanescia","hsr:mortenax-blade":"Mortenax Blade","hsr:ellen-joe":"Ellen Joe","hsr:astra-yao":"Astra Yao","hsr:silver-wolf-lv999":"Silver Wolf LV.999","hsr:sparxie":"Sparxie","hsr:yao-guang":"Yao Guang","hsr:acheron":"Acheron","hsr:dan-heng-imbibitor-lunae":"Dan Heng • Imbibitor Lunae","hsr:jing-yuan":"Jing Yuan"},
-      "version": "4.7 — Phase 1",
+      "version": "4.7 — Phase 2",
       "accent": "#b39ddb",
       "icon": "icons/hsr.jpg",
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1794362654/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-02",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -51,14 +51,13 @@ window.GACHA_DATA =
       "banners": [
         { "title": "Fate/stay Night collab Part 2 — Rin Tohsaka + Gilgamesh (no fixed end)", "characterIds": ["hsr:rin-tohsaka","hsr:gilgamesh"], "collab": true, "start": "2026-07-24", "end": null },
         { "title": "v4.7 — Aeon ★ Aha (new 5★ Quantum Elation; whole version)", "characterIds": ["hsr:nihilux"], "start": "2026-11-11", "end": "2026-12-22" },
-        { "title": "v4.7 Phase 1 reruns — Silver Wolf LV.999 + Sparxie + Yao Guang", "characterIds": ["hsr:silver-wolf-lv999","hsr:sparxie","hsr:yao-guang"], "start": "2026-11-11", "end": "2026-12-02" }
+        { "title": "v4.7 Phase 2 reruns — Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan", "characterIds": ["hsr:acheron","hsr:dan-heng-imbibitor-lunae","hsr:jing-yuan"], "start": "2026-12-02", "end": "2026-12-22" }
       ],
       "upcoming": [
-        { "title": "v4.7 Phase 2 reruns — Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan", "characterIds": ["hsr:acheron","hsr:dan-heng-imbibitor-lunae","hsr:jing-yuan"], "date": "2026-12-02", "endDate": "2026-12-22" },
         { "title": "v4.8 — Ellen Joe (announced ZZZ collaboration character)", "characterIds": ["hsr:ellen-joe"], "collab": true, "date": null },
         { "title": "v4.8 — Astra Yao (announced ZZZ collaboration character)", "characterIds": ["hsr:astra-yao"], "collab": true, "date": null }
       ],
-      "notes": "Version 4.7 is live from Nov 11. Aeon ★ Aha runs for the whole version through Dec 22; Phase 1 reruns Silver Wolf LV.999 + Sparxie + Yao Guang run through Dec 2, followed by Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan through Dec 22. Fate/stay Night collab Part 2 remains open-ended. Ellen Joe and Astra Yao remain announced for Version 4.8 with exact acquisition timing unknown.",
+      "notes": "Version 4.7 Phase 2 is live from Dec 2. Aeon ★ Aha continues through Dec 22 alongside reruns of Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan. Fate/stay Night collab Part 2 remains open-ended. Ellen Joe and Astra Yao remain announced for Version 4.8 with exact acquisition timing unknown.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Honkai-Star-Rail/archives/408381" },
         { "label": "Official news", "url": "https://hsr.hoyoverse.com/en-us/news" }
@@ -68,26 +67,25 @@ window.GACHA_DATA =
       "name": "Zenless Zone Zero",
       "short": "ZZZ",
       "characters": {"zzz:severian":"Severian Lowell","zzz:pheony":"Phoenix Reffaella","zzz:claret-flint":"Claret Flint","zzz:nangong-yu":"Nangong Yu","zzz:roxy-ifrita-pryce":"Roxy Ifrita Pryce","zzz:promeia":"Promeia","zzz:velina":"Velina","zzz:norma":"Norma","zzz:robin":"Robin","zzz:kafka":"Kafka","zzz:sunbringer":"Sunbringer"},
-      "version": "3.3 — Phase 2",
+      "version": "3.4 — Phase 1",
       "accent": "#f57c00",
       "icon": "icons/zzz.jpg",
       "artwork": {
-        "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1792546330/1500x500",
+        "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-02",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
       },
       "banners": [
-        { "title": "v3.3 Phase 2 — Severian Lowell + Norma rerun", "characterIds": ["zzz:severian","zzz:norma"], "start": "2026-11-11", "end": "2026-12-01" }
+        { "title": "v3.4 — Sunbringer (new Void Hunter; Signal Search)", "characterIds": ["zzz:sunbringer"], "start": "2026-12-02", "end": "2027-01-12" },
+        { "title": "v3.4 — Robin (Honkai: Star Rail collaboration; free login reward and Signal Search)", "characterIds": ["zzz:robin"], "collab": true, "start": "2026-12-02", "end": "2027-01-12" }
       ],
       "upcoming": [
-        { "title": "v3.4 — Sunbringer (new Void Hunter; Signal Search)", "characterIds": ["zzz:sunbringer"], "date": "2026-12-02", "endDate": "2027-01-12" },
-        { "title": "v3.4 — Robin (Honkai: Star Rail collaboration; free login reward and Signal Search)", "characterIds": ["zzz:robin"], "collab": true, "date": "2026-12-02", "endDate": "2027-01-12" },
         { "title": "v3.4 — Kafka (Honkai: Star Rail collaboration; limited Signal Search after Jan 1)", "characterIds": ["zzz:kafka"], "collab": true, "date": null }
       ],
-      "notes": "Version 3.3 Phase 2 is live Nov 11–Dec 1 with Severian Lowell + Norma rerun. Phoenix retains her existing character ID (previously leaked as Pheony). Version 3.4, The Finality of the Day, launches Dec 2: Sunbringer and Robin become available from launch and their Signal Searches run through Jan 12, with Robin also granted as a login reward. Kafka joins the limited Signal Search after Jan 1; her exact start date remains unconfirmed.",
+      "notes": "Version 3.4 Phase 1 is live from Dec 2 with Sunbringer and Robin; their Signal Searches run through Jan 12, and Robin is also granted as a login reward. Phoenix retains her existing character ID (previously leaked as Pheony). Kafka joins the limited Signal Search after Jan 1; her exact start date remains unconfirmed.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Zenless-Zone-Zero/archives/435687" },
         { "label": "Official news", "url": "https://zenless.hoyoverse.com/m/en-us/news" }
@@ -103,7 +101,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-02",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -131,7 +129,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1795091494/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-02",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
