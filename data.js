@@ -3,19 +3,19 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-04",
   "games": [
     {
       "name": "Genshin Impact",
       "short": "GI",
-      "characters": {"gi:mitya":"Mitya","gi:valeriy":"Valeriy","gi:tsaritsa":"Tsaritsa (Anastasya)","gi:danica":"Danica","gi:flins":"Flins","gi:ineffa":"Ineffa","gi:vesna":"Vesna","gi:vodyanitsa":"Vodyanitsa","gi:skirk":"Skirk","gi:escoffier":"Escoffier","gi:furina":"Furina","gi:zibai":"Zibai","gi:linnea":"Linnea","gi:varesa":"Varesa","gi:chasca":"Chasca","gi:xilonen":"Xilonen","gi:mualani":"Mualani","gi:kinich":"Kinich"},
+      "characters": {"gi:mitya":"Mitya","gi:valeriy":"Valeriy","gi:tsaritsa":"Tsaritsa (Anastasya)","gi:danica":"Danica","gi:nicole":"Nicole","gi:varka":"Varka","gi:flins":"Flins","gi:ineffa":"Ineffa","gi:vesna":"Vesna","gi:vodyanitsa":"Vodyanitsa","gi:skirk":"Skirk","gi:escoffier":"Escoffier","gi:furina":"Furina","gi:zibai":"Zibai","gi:linnea":"Linnea","gi:varesa":"Varesa","gi:chasca":"Chasca","gi:xilonen":"Xilonen","gi:mualani":"Mualani","gi:kinich":"Kinich"},
       "version": "7.2 — Phase 2",
       "accent": "#4fc3f7",
       "icon": "icons/gi.jpg",
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1796184089/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -25,9 +25,10 @@ window.GACHA_DATA =
         { "title": "v7.2 Phase 2 — Natlan Chronicled Wish: Varesa + Chasca + Xilonen + Mualani + Kinich", "characterIds": ["gi:varesa","gi:chasca","gi:xilonen","gi:mualani","gi:kinich"], "start": "2026-11-24", "end": "2026-12-15" }
       ],
       "upcoming": [
-        { "title": "Anastasya (Tsaritsa) + Danica — officially introduced playable characters", "characterIds": ["gi:tsaritsa","gi:danica"], "date": null }
+        { "title": "v7.3 Phase 1 — Anastasya (Tsaritsa) + Danica", "characterIds": ["gi:tsaritsa","gi:danica"], "date": "2026-12-16" },
+        { "title": "v7.3 Phase 2 reruns — Nicole + Varka", "characterIds": ["gi:nicole","gi:varka"], "date": null }
       ],
-      "notes": "Version 7.2 Phase 2 is live Nov 24–Dec 15 with Zibai + Linnea reruns and the Natlan Chronicled Wish (Varesa, Chasca, Xilonen, Mualani, Kinich). Anastasya and Danica have official playable-character introductions; their version, phase, and banner dates remain unconfirmed.",
+      "notes": "Version 7.2 Phase 2 remains live through Dec 15 with Zibai + Linnea reruns and the Natlan Chronicled Wish. The official Version 7.3 program confirmed a Dec 16 release, with Anastasya (Tsaritsa) + Danica in Phase 1 and Nicole + Varka reruns in Phase 2. Phase 2 timing remains unconfirmed, so its date stays TBA.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Genshin-Impact/archives/305012" },
         { "label": "Official news", "url": "https://genshin.hoyoverse.com/en/news" }
@@ -43,7 +44,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1794362654/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -73,7 +74,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
@@ -101,7 +102,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -122,14 +123,14 @@ window.GACHA_DATA =
     {
       "name": "Girls' Frontline 2: Exilium",
       "short": "GFL2",
-      "characters": {"gfl2:ots-14":"OTs-14","gfl2:basti":"Basti","gfl2:voymastina":"Voymastina","gfl2:soppo":"Soppo","gfl2:loreley":"Loreley","gfl2:alva":"Alva","gfl2:mityl":"Mityl","gfl2:cheyanne":"Cheyanne","gfl2:liushih":"Liushih","gfl2:faelynn":"Faelynn","gfl2:welrod":"Welrod","gfl2:sextans":"Sextans","gfl2:phaetusa":"Phaetusa","gfl2:koleda":"Koleda","gfl2:nikketa":"Nikketa","gfl2:asteria":"Asteria"},
+      "characters": {"gfl2:ots-14":"OTs-14","gfl2:basti":"Basti","gfl2:voymastina":"Voymastina","gfl2:soppo":"Soppo","gfl2:loreley":"Loreley","gfl2:alva":"Alva","gfl2:mityl":"Mityl","gfl2:cheyanne":"Cheyanne","gfl2:liushih":"Liushih","gfl2:faelynn":"Faelynn","gfl2:welrod":"Welrod","gfl2:sextans":"Sextans","gfl2:phaetusa":"Phaetusa","gfl2:koleda":"Koleda","gfl2:nikketa":"Nikketa","gfl2:asteria":"Asteria","gfl2:sharkry":"Sharkry","gfl2:nagant":"Nagant"},
       "version": "ILIAD",
       "accent": "#90a4ae",
       "icon": "icons/gfl2.jpg",
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1795091494/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
@@ -138,9 +139,9 @@ window.GACHA_DATA =
         { "title": "Koleda + OTs-14 + Nikketa", "characterIds": ["gfl2:koleda","gfl2:ots-14","gfl2:nikketa"], "start": "2026-11-19", "end": "2026-12-09" }
       ],
       "upcoming": [
-        { "title": "Asteria + Soppo + third rate-up Doll TBA", "characterIds": ["gfl2:asteria","gfl2:soppo"], "date": "2026-12-10", "endDate": "2026-12-30" }
+        { "title": "Asteria + Sharkry + Nagant", "characterIds": ["gfl2:asteria","gfl2:sharkry","gfl2:nagant"], "date": "2026-12-10", "endDate": "2026-12-30" }
       ],
-      "notes": "The healthy Global mirror and official Nov 19 Steam update confirm Koleda + OTs-14 + Nikketa are live Nov 19–Dec 9 in the ILIAD update. The mirror lists Asteria + Soppo + an unresolved third rate-up Doll for Dec 10–30; only the two named Dolls are recorded, and no CN ordering or identities were used.",
+      "notes": "Koleda + OTs-14 + Nikketa remain live through Dec 9 in the ILIAD update. A newer official Global announcement supersedes the digest’s provisional lineup and confirms Asteria + Sharkry + Nagant for Dec 10–30. No CN ordering or identities were used.",
       "links": [
         { "label": "GFL2.help banners", "url": "https://gfl2.help/en/banners" }
       ]
