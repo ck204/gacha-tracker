@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-11",
   "games": [
     {
       "name": "Genshin Impact",
@@ -55,10 +55,12 @@ window.GACHA_DATA =
         { "title": "v4.7 Phase 2 reruns — Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan", "characterIds": ["hsr:acheron","hsr:dan-heng-imbibitor-lunae","hsr:jing-yuan"], "start": "2026-12-02", "end": "2026-12-22" }
       ],
       "upcoming": [
-        { "title": "v4.8 — Ellen Joe (announced ZZZ collaboration character)", "characterIds": ["hsr:ellen-joe"], "collab": true, "date": null },
-        { "title": "v4.8 — Astra Yao (announced ZZZ collaboration character)", "characterIds": ["hsr:astra-yao"], "collab": true, "date": null }
+        { "title": "v4.8 whole version — Ellen Joe (ZZZ collaboration)", "characterIds": ["hsr:ellen-joe"], "collab": true, "date": "2026-12-23" },
+        { "title": "v4.8 whole version — Astra Yao (ZZZ collaboration; free login reward and Event Warp)", "characterIds": ["hsr:astra-yao"], "collab": true, "date": "2026-12-23" },
+        { "title": "v4.8 Phase 1 rerun — Robin Summeretto", "characterIds": ["hsr:robin-summeretto"], "date": "2026-12-23" },
+        { "title": "v4.8 Phase 2 rerun — Aventurine Waveflair", "characterIds": ["hsr:aventurine-waveflair"], "date": null }
       ],
-      "notes": "Version 4.7 Phase 2 is live from Dec 2. Aeon ★ Aha continues through Dec 22 alongside reruns of Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan. Fate/stay Night collab Part 2 remains open-ended. Ellen Joe and Astra Yao remain announced for Version 4.8 with exact acquisition timing unknown.",
+      "notes": "Version 4.7 Phase 2 remains live through Dec 22 with Aeon ★ Aha and reruns of Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan. Fate/stay Night collab Part 2 remains open-ended. The official Version 4.8 program confirmed Ellen Joe and Astra Yao for the whole version, Robin Summeretto in Phase 1, and Aventurine Waveflair in Phase 2. The Dec 23 version start follows the verified contiguous boundary; Phase 2 timing remains TBA.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Honkai-Star-Rail/archives/408381" },
         { "label": "Official news", "url": "https://hsr.hoyoverse.com/en-us/news" }
@@ -136,12 +138,10 @@ window.GACHA_DATA =
         "mobilePosition": "62% center"
       },
       "banners": [
-        { "title": "Koleda + OTs-14 + Nikketa", "characterIds": ["gfl2:koleda","gfl2:ots-14","gfl2:nikketa"], "start": "2026-11-19", "end": "2026-12-09" }
+        { "title": "Asteria + Sharkry + Nagant", "characterIds": ["gfl2:asteria","gfl2:sharkry","gfl2:nagant"], "start": "2026-12-10", "end": "2026-12-30" }
       ],
-      "upcoming": [
-        { "title": "Asteria + Sharkry + Nagant", "characterIds": ["gfl2:asteria","gfl2:sharkry","gfl2:nagant"], "date": "2026-12-10", "endDate": "2026-12-30" }
-      ],
-      "notes": "Koleda + OTs-14 + Nikketa remain live through Dec 9 in the ILIAD update. A newer official Global announcement supersedes the digest’s provisional lineup and confirms Asteria + Sharkry + Nagant for Dec 10–30. No CN ordering or identities were used.",
+      "upcoming": [],
+      "notes": "Asteria + Sharkry + Nagant are live on Global from Dec 10–30. The fresh GFL2.help compact digest disagrees on the companion lineup, but the newer official Global announcement remains authoritative. No CN ordering or identities were used.",
       "links": [
         { "label": "GFL2.help banners", "url": "https://gfl2.help/en/banners" }
       ]
