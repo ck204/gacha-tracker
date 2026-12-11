@@ -1,13 +1,13 @@
 {
   "version": 1,
   "provider": "FxEmbed public profile API",
-  "generatedAt": "2026-12-10T04:02:00.678Z",
+  "generatedAt": "2026-12-11T06:31:50.111Z",
   "games": {
     "GI": {
       "sourceUrl": "https://x.com/GenshinImpact",
       "providerUrl": "https://api.fxtwitter.com/2/profile/GenshinImpact",
-      "attemptedAt": "2026-12-10T04:01:52.541Z",
-      "status": "ok",
+      "attemptedAt": "2026-12-11T06:31:24.825Z",
+      "status": "error",
       "accountId": "1072404907230060544",
       "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1796390134/1500x500",
       "verifiedAt": "2026-12-10T04:01:56.554Z",
@@ -17,13 +17,14 @@
         "width": 1500,
         "contentType": "image/jpeg",
         "byteLength": 694767
-      }
+      },
+      "error": "FxEmbed profile lookup https://api.fxtwitter.com/2/profile/id:1072404907230060544: HTTP 404"
     },
     "HSR": {
       "sourceUrl": "https://x.com/honkaistarrail",
       "providerUrl": "https://api.fxtwitter.com/2/profile/honkaistarrail",
-      "attemptedAt": "2026-12-10T04:01:56.559Z",
-      "status": "ok",
+      "attemptedAt": "2026-12-11T06:31:29.905Z",
+      "status": "error",
       "accountId": "1412998764701249542",
       "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1796638186/1500x500",
       "verifiedAt": "2026-12-10T04:01:56.884Z",
@@ -33,13 +34,14 @@
         "width": 1500,
         "contentType": "image/jpeg",
         "byteLength": 580754
-      }
+      },
+      "error": "FxEmbed profile lookup https://api.fxtwitter.com/2/profile/id:1412998764701249542: HTTP 404"
     },
     "ZZZ": {
       "sourceUrl": "https://x.com/ZZZ_EN",
       "providerUrl": "https://api.fxtwitter.com/2/profile/ZZZ_EN",
-      "attemptedAt": "2026-12-10T04:01:56.884Z",
-      "status": "ok",
+      "attemptedAt": "2026-12-11T06:31:34.912Z",
+      "status": "error",
       "accountId": "1508387670208270343",
       "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
       "verifiedAt": "2026-12-10T04:01:57.028Z",
@@ -49,13 +51,14 @@
         "width": 1500,
         "contentType": "image/jpeg",
         "byteLength": 299408
-      }
+      },
+      "error": "FxEmbed profile lookup https://api.fxtwitter.com/2/profile/id:1508387670208270343: HTTP 404"
     },
     "AKE": {
       "sourceUrl": "https://x.com/AKEndfield",
       "providerUrl": "https://api.fxtwitter.com/2/profile/AKEndfield",
-      "attemptedAt": "2026-12-10T04:01:57.028Z",
-      "status": "ok",
+      "attemptedAt": "2026-12-11T06:31:39.913Z",
+      "status": "error",
       "accountId": "1501126821727059969",
       "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
       "verifiedAt": "2026-12-10T04:02:00.472Z",
@@ -65,13 +68,14 @@
         "width": 1500,
         "contentType": "image/jpeg",
         "byteLength": 715186
-      }
+      },
+      "error": "FxEmbed profile lookup https://api.fxtwitter.com/2/profile/id:1501126821727059969: HTTP 404"
     },
     "GFL2": {
       "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
       "providerUrl": "https://api.fxtwitter.com/2/profile/GFL2EXILIUM_EN",
-      "attemptedAt": "2026-12-10T04:02:00.473Z",
-      "status": "ok",
+      "attemptedAt": "2026-12-11T06:31:45.181Z",
+      "status": "error",
       "accountId": "1801169021758517248",
       "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1795091494/1500x500",
       "verifiedAt": "2026-12-10T04:02:00.678Z",
@@ -81,7 +85,8 @@
         "width": 1500,
         "contentType": "image/jpeg",
         "byteLength": 501762
-      }
+      },
+      "error": "FxEmbed profile lookup https://api.fxtwitter.com/2/profile/id:1801169021758517248: HTTP 404"
     }
   }
 }
