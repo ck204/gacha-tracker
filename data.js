@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-14",
   "games": [
     {
       "name": "Genshin Impact",
@@ -15,7 +15,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1796390134/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-14",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -25,10 +25,10 @@ window.GACHA_DATA =
         { "title": "v7.2 Phase 2 — Natlan Chronicled Wish: Varesa + Chasca + Xilonen + Mualani + Kinich", "characterIds": ["gi:varesa","gi:chasca","gi:xilonen","gi:mualani","gi:kinich"], "start": "2026-11-24", "end": "2026-12-15" }
       ],
       "upcoming": [
-        { "title": "v7.3 Phase 1 — Anastasya (Tsaritsa) + Danica", "characterIds": ["gi:tsaritsa","gi:danica"], "date": "2026-12-16" },
-        { "title": "v7.3 Phase 2 reruns — Nicole + Varka", "characterIds": ["gi:nicole","gi:varka"], "date": null }
+        { "title": "v7.3 Phase 1 — Anastasya (Tsaritsa) + Danica", "characterIds": ["gi:tsaritsa","gi:danica"], "date": "2026-12-16", "endDate": "2027-01-05" },
+        { "title": "v7.3 Phase 2 reruns — Nicole + Varka", "characterIds": ["gi:nicole","gi:varka"], "date": "2027-01-05" }
       ],
-      "notes": "Version 7.2 Phase 2 remains live through Dec 15 with Zibai + Linnea reruns and the Natlan Chronicled Wish. The official Version 7.3 program confirmed a Dec 16 release, with Anastasya (Tsaritsa) + Danica in Phase 1 and Nicole + Varka reruns in Phase 2. Phase 2 timing remains unconfirmed, so its date stays TBA.",
+      "notes": "Version 7.2 Phase 2 remains live through Dec 15 with Zibai + Linnea reruns and the Natlan Chronicled Wish. The official Version 7.3 Phase I notice confirms Anastasya (Tsaritsa) + Danica from Dec 16 through Jan 5; the Nicole + Varka rerun phase therefore begins at the verified contiguous Jan 5 boundary, with its end still unconfirmed.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Genshin-Impact/archives/305012" },
         { "label": "Official news", "url": "https://genshin.hoyoverse.com/en/news" }
@@ -42,9 +42,9 @@ window.GACHA_DATA =
       "accent": "#b39ddb",
       "icon": "icons/hsr.jpg",
       "artwork": {
-        "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1796638186/1500x500",
+        "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1796991474/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-14",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -76,7 +76,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-14",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
@@ -104,7 +104,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-14",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -130,9 +130,9 @@ window.GACHA_DATA =
       "accent": "#90a4ae",
       "icon": "icons/gfl2.jpg",
       "artwork": {
-        "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1795091494/1500x500",
+        "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1796907618/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-14",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
