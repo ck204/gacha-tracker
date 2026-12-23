@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "games": [
     {
       "name": "Genshin Impact",
@@ -15,7 +15,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1797387758/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-23",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -36,29 +36,27 @@ window.GACHA_DATA =
       "name": "Honkai: Star Rail",
       "short": "HSR",
       "characters": {"hsr:nihilux":"Aeon ★ Aha","hsr:robin-summeretto":"Robin Summeretto","hsr:hyacine":"Hyacine","hsr:rin-tohsaka":"Rin Tohsaka","hsr:gilgamesh":"Gilgamesh","hsr:aventurine-waveflair":"Aventurine Waveflair","hsr:ashveil":"Ashveil","hsr:pearl":"Pearl","hsr:evanescia":"Evanescia","hsr:mortenax-blade":"Mortenax Blade","hsr:ellen-joe":"Ellen Joe","hsr:astra-yao":"Astra Yao","hsr:silver-wolf-lv999":"Silver Wolf LV.999","hsr:sparxie":"Sparxie","hsr:yao-guang":"Yao Guang","hsr:acheron":"Acheron","hsr:dan-heng-imbibitor-lunae":"Dan Heng • Imbibitor Lunae","hsr:jing-yuan":"Jing Yuan"},
-      "version": "4.7 — Phase 2",
+      "version": "4.8 — Phase 1",
       "accent": "#b39ddb",
       "icon": "icons/hsr.jpg",
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1796991474/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-23",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
       },
       "banners": [
         { "title": "Fate/stay Night collab Part 2 — Rin Tohsaka + Gilgamesh (no fixed end)", "characterIds": ["hsr:rin-tohsaka","hsr:gilgamesh"], "collab": true, "start": "2026-07-24", "end": null },
-        { "title": "v4.7 — Aeon ★ Aha (new 5★ Quantum Elation; whole version)", "characterIds": ["hsr:nihilux"], "start": "2026-11-11", "end": "2026-12-22" },
-        { "title": "v4.7 Phase 2 reruns — Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan", "characterIds": ["hsr:acheron","hsr:dan-heng-imbibitor-lunae","hsr:jing-yuan"], "start": "2026-12-02", "end": "2026-12-22" }
+        { "title": "v4.8 whole version — Ellen Joe (ZZZ collaboration)", "characterIds": ["hsr:ellen-joe"], "collab": true, "start": "2026-12-23", "end": "2027-02-01" },
+        { "title": "v4.8 whole version — Astra Yao (ZZZ collaboration; free login reward and Event Warp)", "characterIds": ["hsr:astra-yao"], "collab": true, "start": "2026-12-23", "end": "2027-02-01" },
+        { "title": "v4.8 Phase 1 rerun — Robin Summeretto", "characterIds": ["hsr:robin-summeretto"], "start": "2026-12-23", "end": "2027-01-13" }
       ],
       "upcoming": [
-        { "title": "v4.8 whole version — Ellen Joe (ZZZ collaboration)", "characterIds": ["hsr:ellen-joe"], "collab": true, "date": "2026-12-23" },
-        { "title": "v4.8 whole version — Astra Yao (ZZZ collaboration; free login reward and Event Warp)", "characterIds": ["hsr:astra-yao"], "collab": true, "date": "2026-12-23" },
-        { "title": "v4.8 Phase 1 rerun — Robin Summeretto", "characterIds": ["hsr:robin-summeretto"], "date": "2026-12-23" },
-        { "title": "v4.8 Phase 2 rerun — Aventurine Waveflair", "characterIds": ["hsr:aventurine-waveflair"], "date": null }
+        { "title": "v4.8 Phase 2 rerun — Aventurine Waveflair", "characterIds": ["hsr:aventurine-waveflair"], "date": "2027-01-13", "endDate": "2027-02-01" }
       ],
-      "notes": "Version 4.7 Phase 2 remains live through Dec 22 with Aeon ★ Aha and reruns of Acheron + Dan Heng • Imbibitor Lunae + Jing Yuan. Fate/stay Night collab Part 2 remains open-ended. The official Version 4.8 program confirmed Ellen Joe and Astra Yao for the whole version, Robin Summeretto in Phase 1, and Aventurine Waveflair in Phase 2. The Dec 23 version start follows the verified contiguous boundary; Phase 2 timing remains TBA.",
+      "notes": "Version 4.8 Phase 1 is live from Dec 23. The ZZZ collaboration Event Warps for Ellen Joe and Astra Yao run through Feb 1, while Robin Summeretto's rerun runs through Jan 13. Aventurine Waveflair's Phase 2 rerun begins at the verified contiguous Jan 13 boundary and runs through the Feb 1 version end. Fate/stay Night collab Part 2 remains open-ended.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Honkai-Star-Rail/archives/408381" },
         { "label": "Official news", "url": "https://hsr.hoyoverse.com/en-us/news" }
@@ -74,7 +72,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-23",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
@@ -102,7 +100,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-23",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -128,7 +126,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1796907618/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-23",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
