@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-25",
   "games": [
     {
       "name": "Genshin Impact",
@@ -15,7 +15,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1797387758/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-12-23",
+        "checkedAt": "2026-12-25",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -40,9 +40,9 @@ window.GACHA_DATA =
       "accent": "#b39ddb",
       "icon": "icons/hsr.jpg",
       "artwork": {
-        "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1796991474/1500x500",
+        "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1797994432/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-12-23",
+        "checkedAt": "2026-12-25",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -72,7 +72,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-12-23",
+        "checkedAt": "2026-12-25",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
@@ -100,17 +100,16 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-12-23",
+        "checkedAt": "2026-12-25",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
       },
       "banners": [
-        { "title": "Meeting You in the World o'Shrooms — Anvil, Backpack, Plus A Pot o'Honey — Kay (new 6★ Nature Vanguard)", "characterIds": ["ake:kay"], "start": "2026-11-25", "end": "2026-12-23" },
         { "title": "Meeting You in the World o'Shrooms — Precious Scarlet RE-Factor #1 — Rossi rerun", "characterIds": ["ake:rossi"], "start": "2026-12-16", "end": "2027-01-07" }
       ],
       "upcoming": [],
-      "notes": "Meeting You in the World o'Shrooms is live with Kay and Rossi. Kay runs through Dec 23, while Rossi's rerun began Dec 16 and runs through Jan 7; Gilberta's rerun ended Dec 16. Mimino is a free event reward rather than a Headhunting banner.",
+      "notes": "Meeting You in the World o'Shrooms remains live with Rossi's rerun through Jan 7. Kay's Chartered Headhunting ended Dec 23, and no successor Chartered Headhunting banner has been officially announced. Mimino is a free event reward rather than a Headhunting banner.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Arknights-Endfield/archives/524215" },
         { "label": "Official site", "url": "https://endfield.gryphline.com/" }
@@ -119,14 +118,14 @@ window.GACHA_DATA =
     {
       "name": "Girls' Frontline 2: Exilium",
       "short": "GFL2",
-      "characters": {"gfl2:ots-14":"OTs-14","gfl2:basti":"Basti","gfl2:voymastina":"Voymastina","gfl2:soppo":"Soppo","gfl2:loreley":"Loreley","gfl2:alva":"Alva","gfl2:mityl":"Mityl","gfl2:cheyanne":"Cheyanne","gfl2:liushih":"Liushih","gfl2:faelynn":"Faelynn","gfl2:welrod":"Welrod","gfl2:sextans":"Sextans","gfl2:phaetusa":"Phaetusa","gfl2:koleda":"Koleda","gfl2:nikketa":"Nikketa","gfl2:asteria":"Asteria","gfl2:sharkry":"Sharkry","gfl2:nagant":"Nagant"},
+      "characters": {"gfl2:ots-14":"OTs-14","gfl2:basti":"Basti","gfl2:voymastina":"Voymastina","gfl2:soppo":"Soppo","gfl2:loreley":"Loreley","gfl2:alva":"Alva","gfl2:mityl":"Mityl","gfl2:cheyanne":"Cheyanne","gfl2:liushih":"Liushih","gfl2:faelynn":"Faelynn","gfl2:welrod":"Welrod","gfl2:sextans":"Sextans","gfl2:phaetusa":"Phaetusa","gfl2:koleda":"Koleda","gfl2:nikketa":"Nikketa","gfl2:asteria":"Asteria","gfl2:sharkry":"Sharkry","gfl2:nagant":"Nagant","gfl2:cecilia":"Cecilia"},
       "version": "ILIAD",
       "accent": "#90a4ae",
       "icon": "icons/gfl2.jpg",
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1796907618/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-12-23",
+        "checkedAt": "2026-12-25",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
@@ -134,8 +133,10 @@ window.GACHA_DATA =
       "banners": [
         { "title": "Asteria + Sharkry + Nagant", "characterIds": ["gfl2:asteria","gfl2:sharkry","gfl2:nagant"], "start": "2026-12-10", "end": "2026-12-30" }
       ],
-      "upcoming": [],
-      "notes": "Asteria + Sharkry + Nagant are live on Global from Dec 10–30. The fresh GFL2.help compact digest disagrees on the companion lineup, but the newer official Global announcement remains authoritative. No CN ordering or identities were used.",
+      "upcoming": [
+        { "title": "Cecilia + Mityl (third rate-up slot unconfirmed)", "characterIds": ["gfl2:cecilia","gfl2:mityl"], "date": "2026-12-31", "endDate": "2027-01-20" }
+      ],
+      "notes": "Asteria + Sharkry + Nagant remain live on Global through Dec 30. The fresh GFL2.help Global digest lists Cecilia + Mityl for Dec 31–Jan 20 but leaves the third rate-up slot unknown, so no third identity is inferred. The digest still disagrees with the newer official Global announcement on the current companion lineup; Sharkry + Nagant remain the last-known-good verified companions. No CN ordering or identities were used.",
       "links": [
         { "label": "GFL2.help banners", "url": "https://gfl2.help/en/banners" }
       ]
