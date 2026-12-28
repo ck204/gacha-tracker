@@ -3,19 +3,19 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-28",
   "games": [
     {
       "name": "Genshin Impact",
       "short": "GI",
-      "characters": {"gi:mitya":"Mitya","gi:valeriy":"Valeriy","gi:tsaritsa":"Tsaritsa (Anastasya)","gi:danica":"Danica","gi:nicole":"Nicole","gi:varka":"Varka","gi:flins":"Flins","gi:ineffa":"Ineffa","gi:vesna":"Vesna","gi:vodyanitsa":"Vodyanitsa","gi:skirk":"Skirk","gi:escoffier":"Escoffier","gi:furina":"Furina","gi:zibai":"Zibai","gi:linnea":"Linnea","gi:varesa":"Varesa","gi:chasca":"Chasca","gi:xilonen":"Xilonen","gi:mualani":"Mualani","gi:kinich":"Kinich"},
+      "characters": {"gi:mitya":"Mitya","gi:valeriy":"Valeriy","gi:tsaritsa":"Tsaritsa (Anastasya)","gi:danica":"Danica","gi:nicole":"Nicole","gi:varka":"Varka","gi:flins":"Flins","gi:ineffa":"Ineffa","gi:vesna":"Vesna","gi:vodyanitsa":"Vodyanitsa","gi:skirk":"Skirk","gi:escoffier":"Escoffier","gi:furina":"Furina","gi:zibai":"Zibai","gi:linnea":"Linnea","gi:varesa":"Varesa","gi:chasca":"Chasca","gi:xilonen":"Xilonen","gi:mualani":"Mualani","gi:kinich":"Kinich","gi:pingmo":"Pingmo","gi:qingping":"Qingping"},
       "version": "7.3 — Phase 1",
       "accent": "#4fc3f7",
       "icon": "icons/gi.jpg",
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1797387758/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-12-25",
+        "checkedAt": "2026-12-28",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -24,9 +24,11 @@ window.GACHA_DATA =
         { "title": "v7.3 Phase 1 — Anastasya (Tsaritsa) + Danica", "characterIds": ["gi:tsaritsa","gi:danica"], "start": "2026-12-16", "end": "2027-01-05" }
       ],
       "upcoming": [
-        { "title": "v7.3 Phase 2 reruns — Nicole + Varka", "characterIds": ["gi:nicole","gi:varka"], "date": "2027-01-05" }
+        { "title": "v7.3 Phase 2 reruns — Nicole + Varka", "characterIds": ["gi:nicole","gi:varka"], "date": "2027-01-05" },
+        { "title": "Officially revealed playable character — Pingmo", "characterIds": ["gi:pingmo"], "date": null },
+        { "title": "Officially revealed playable character — Qingping", "characterIds": ["gi:qingping"], "date": null }
       ],
-      "notes": "Version 7.3 Phase 1 is live from Dec 16 through Jan 5 with Anastasya (Tsaritsa) + Danica. The Nicole + Varka rerun phase begins at the verified contiguous Jan 5 boundary; its end remains unconfirmed.",
+      "notes": "Version 7.3 Phase 1 is live from Dec 16 through Jan 5 with Anastasya (Tsaritsa) + Danica. The Nicole + Varka rerun phase begins at the verified contiguous Jan 5 boundary; its end remains unconfirmed. Pingmo and Qingping have official playable-character reveals, but no exact banner version or date is assigned here until confirmed.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Genshin-Impact/archives/305012" },
         { "label": "Official news", "url": "https://genshin.hoyoverse.com/en/news" }
@@ -42,7 +44,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1797994432/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-12-25",
+        "checkedAt": "2026-12-28",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -72,7 +74,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-12-25",
+        "checkedAt": "2026-12-28",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
@@ -82,9 +84,9 @@ window.GACHA_DATA =
         { "title": "v3.4 — Robin (Honkai: Star Rail collaboration; free login reward and Signal Search)", "characterIds": ["zzz:robin"], "collab": true, "start": "2026-12-02", "end": "2027-01-12" }
       ],
       "upcoming": [
-        { "title": "v3.4 — Kafka (Honkai: Star Rail collaboration; limited Signal Search after Jan 1)", "characterIds": ["zzz:kafka"], "collab": true, "date": null }
+        { "title": "v3.4 Phase 2 — Kafka (Honkai: Star Rail collaboration; limited Signal Search)", "characterIds": ["zzz:kafka"], "collab": true, "date": "2027-01-01", "endDate": "2027-01-21" }
       ],
-      "notes": "Version 3.4 Phase 1 is live from Dec 2 with Sunbringer and Robin; their Signal Searches run through Jan 12, and Robin is also granted as a login reward. Phoenix retains her existing character ID (previously leaked as Pheony). Kafka joins the limited Signal Search after Jan 1; her exact start date remains unconfirmed.",
+      "notes": "Version 3.4 Phase 1 is live from Dec 2 with Sunbringer and Robin; their Signal Searches run through Jan 12, and Robin is also granted as a login reward. Phoenix retains her existing character ID (previously leaked as Pheony). Kafka's collaboration Signal Search runs Jan 1–21 in the overlapping Phase 2 schedule.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Zenless-Zone-Zero/archives/435687" },
         { "label": "Official news", "url": "https://zenless.hoyoverse.com/m/en-us/news" }
@@ -100,7 +102,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-12-25",
+        "checkedAt": "2026-12-28",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -118,14 +120,14 @@ window.GACHA_DATA =
     {
       "name": "Girls' Frontline 2: Exilium",
       "short": "GFL2",
-      "characters": {"gfl2:ots-14":"OTs-14","gfl2:basti":"Basti","gfl2:voymastina":"Voymastina","gfl2:soppo":"Soppo","gfl2:loreley":"Loreley","gfl2:alva":"Alva","gfl2:mityl":"Mityl","gfl2:cheyanne":"Cheyanne","gfl2:liushih":"Liushih","gfl2:faelynn":"Faelynn","gfl2:welrod":"Welrod","gfl2:sextans":"Sextans","gfl2:phaetusa":"Phaetusa","gfl2:koleda":"Koleda","gfl2:nikketa":"Nikketa","gfl2:asteria":"Asteria","gfl2:sharkry":"Sharkry","gfl2:nagant":"Nagant","gfl2:cecilia":"Cecilia"},
+      "characters": {"gfl2:ots-14":"OTs-14","gfl2:basti":"Basti","gfl2:voymastina":"Voymastina","gfl2:soppo":"Soppo","gfl2:loreley":"Loreley","gfl2:alva":"Alva","gfl2:mityl":"Mityl","gfl2:cheyanne":"Cheyanne","gfl2:liushih":"Liushih","gfl2:faelynn":"Faelynn","gfl2:welrod":"Welrod","gfl2:sextans":"Sextans","gfl2:phaetusa":"Phaetusa","gfl2:koleda":"Koleda","gfl2:nikketa":"Nikketa","gfl2:asteria":"Asteria","gfl2:sharkry":"Sharkry","gfl2:nagant":"Nagant","gfl2:cecilia":"Cecilia","gfl2:centaureissi":"Centaureissi"},
       "version": "ILIAD",
       "accent": "#90a4ae",
       "icon": "icons/gfl2.jpg",
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1796907618/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-12-25",
+        "checkedAt": "2026-12-28",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
@@ -134,9 +136,9 @@ window.GACHA_DATA =
         { "title": "Asteria + Sharkry + Nagant", "characterIds": ["gfl2:asteria","gfl2:sharkry","gfl2:nagant"], "start": "2026-12-10", "end": "2026-12-30" }
       ],
       "upcoming": [
-        { "title": "Cecilia + Mityl (third rate-up slot unconfirmed)", "characterIds": ["gfl2:cecilia","gfl2:mityl"], "date": "2026-12-31", "endDate": "2027-01-20" }
+        { "title": "Cecilia + Mityl + Centaureissi", "characterIds": ["gfl2:cecilia","gfl2:mityl","gfl2:centaureissi"], "date": "2026-12-31", "endDate": "2027-01-20" }
       ],
-      "notes": "Asteria + Sharkry + Nagant remain live on Global through Dec 30. The fresh GFL2.help Global digest lists Cecilia + Mityl for Dec 31–Jan 20 but leaves the third rate-up slot unknown, so no third identity is inferred. The digest still disagrees with the newer official Global announcement on the current companion lineup; Sharkry + Nagant remain the last-known-good verified companions. No CN ordering or identities were used.",
+      "notes": "Asteria + Sharkry + Nagant remain live on Global through Dec 30. The fresh GFL2.help Global digest and official Global announcements now confirm Cecilia + Mityl + Centaureissi for Dec 31–Jan 20. The digest still disagrees with the newer official Global announcement on the current companion lineup; Sharkry + Nagant remain the last-known-good verified companions. No CN ordering or identities were used.",
       "links": [
         { "label": "GFL2.help banners", "url": "https://gfl2.help/en/banners" }
       ]
