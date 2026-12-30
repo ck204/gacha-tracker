@@ -1,16 +1,16 @@
 {
   "version": 1,
   "provider": "FxEmbed public profile API",
-  "generatedAt": "2026-12-29T20:43:35.342Z",
+  "generatedAt": "2026-12-30T20:10:59.264Z",
   "games": {
     "GI": {
       "sourceUrl": "https://x.com/GenshinImpact",
       "providerUrl": "https://api.fxtwitter.com/2/profile/GenshinImpact",
-      "attemptedAt": "2026-12-29T20:43:17.108Z",
+      "attemptedAt": "2026-12-30T20:10:36.872Z",
       "status": "ok",
       "accountId": "1072404907230060544",
       "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1797387758/1500x500",
-      "verifiedAt": "2026-12-29T20:43:21.846Z",
+      "verifiedAt": "2026-12-30T20:10:41.683Z",
       "imageSha256": "74d3649f4bea77c11d9c34d5a9b118dcceb4e8984cac059a77bb47e1ee617b6c",
       "image": {
         "height": 500,
@@ -22,11 +22,11 @@
     "HSR": {
       "sourceUrl": "https://x.com/honkaistarrail",
       "providerUrl": "https://api.fxtwitter.com/2/profile/honkaistarrail",
-      "attemptedAt": "2026-12-29T20:43:21.847Z",
+      "attemptedAt": "2026-12-30T20:10:41.684Z",
       "status": "ok",
       "accountId": "1412998764701249542",
       "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1797994432/1500x500",
-      "verifiedAt": "2026-12-29T20:43:26.335Z",
+      "verifiedAt": "2026-12-30T20:10:46.022Z",
       "imageSha256": "ac3f3306a50743302224313adc83a69c7bb6e84b019590f7d04878fb781175d0",
       "image": {
         "height": 500,
@@ -38,27 +38,27 @@
     "ZZZ": {
       "sourceUrl": "https://x.com/ZZZ_EN",
       "providerUrl": "https://api.fxtwitter.com/2/profile/ZZZ_EN",
-      "attemptedAt": "2026-12-29T20:43:26.335Z",
+      "attemptedAt": "2026-12-30T20:10:46.023Z",
       "status": "ok",
       "accountId": "1508387670208270343",
-      "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
-      "verifiedAt": "2026-12-29T20:43:26.390Z",
-      "imageSha256": "7b992cdd262da66a9deab0a62880d07521d68b274d35e550143f166dc703fed5",
+      "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1798601034/1500x500",
+      "verifiedAt": "2026-12-30T20:10:50.560Z",
+      "imageSha256": "e7145a3cd73d4783568ba8499c3e7178011f45bd1a0129795bb2711c7d2e198f",
       "image": {
         "height": 500,
         "width": 1500,
         "contentType": "image/jpeg",
-        "byteLength": 299408
+        "byteLength": 285919
       }
     },
     "AKE": {
       "sourceUrl": "https://x.com/AKEndfield",
       "providerUrl": "https://api.fxtwitter.com/2/profile/AKEndfield",
-      "attemptedAt": "2026-12-29T20:43:26.391Z",
+      "attemptedAt": "2026-12-30T20:10:50.560Z",
       "status": "ok",
       "accountId": "1501126821727059969",
       "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1798544364/1500x500",
-      "verifiedAt": "2026-12-29T20:43:30.915Z",
+      "verifiedAt": "2026-12-30T20:10:54.930Z",
       "imageSha256": "4efa2837d91bf80776b312aa96c46b015f77f49e61fa5cd29f3064b4d351b589",
       "image": {
         "height": 500,
@@ -70,11 +70,11 @@
     "GFL2": {
       "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
       "providerUrl": "https://api.fxtwitter.com/2/profile/GFL2EXILIUM_EN",
-      "attemptedAt": "2026-12-29T20:43:30.915Z",
+      "attemptedAt": "2026-12-30T20:10:54.931Z",
       "status": "ok",
       "accountId": "1801169021758517248",
       "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1796907618/1500x500",
-      "verifiedAt": "2026-12-29T20:43:35.342Z",
+      "verifiedAt": "2026-12-30T20:10:59.264Z",
       "imageSha256": "9b671eb7851a7f1d7f4e4e4d35b4a1e1ae9281ff7925e32639e95af1ad9d15b0",
       "image": {
         "height": 500,
