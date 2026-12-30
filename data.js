@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-30",
   "games": [
     {
       "name": "Genshin Impact",
@@ -15,7 +15,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1797387758/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-12-28",
+        "checkedAt": "2026-12-30",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -44,7 +44,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1797994432/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-12-28",
+        "checkedAt": "2026-12-30",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -74,7 +74,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-12-28",
+        "checkedAt": "2026-12-30",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
@@ -95,14 +95,14 @@ window.GACHA_DATA =
     {
       "name": "Arknights: Endfield",
       "short": "AKE",
-      "characters": {"ake:si":"Si","ake:ye-minghui":"Ye Minghui","ake:argent-flow":"Argent Flow","ake:typhoeus":"Typhoeus","ake:yvonne":"Yvonne","ake:tangtang":"Tangtang","ake:kay":"Kay","ake:gilberta":"Gilberta","ake:rossi":"Rossi"},
+      "characters": {"ake:si":"Si","ake:ye-minghui":"Ye Minghui","ake:argent-flow":"Argent Flow","ake:typhoeus":"Typhoeus","ake:yvonne":"Yvonne","ake:tangtang":"Tangtang","ake:kay":"Kay","ake:gilberta":"Gilberta","ake:rossi":"Rossi","ake:warfarin":"Warfarin","ake:namtch":"Namtch","ake:zhuang-fangyi":"Zhuang Fangyi"},
       "version": "Meeting You in the World o'Shrooms",
       "accent": "#ffd54f",
       "icon": "icons/ake.jpg",
       "artwork": {
-        "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1795260910/1500x500",
+        "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1798544364/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-12-28",
+        "checkedAt": "2026-12-30",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -110,8 +110,12 @@ window.GACHA_DATA =
       "banners": [
         { "title": "Meeting You in the World o'Shrooms — Precious Scarlet RE-Factor #1 — Rossi rerun", "characterIds": ["ake:rossi"], "start": "2026-12-16", "end": "2027-01-07" }
       ],
-      "upcoming": [],
-      "notes": "Meeting You in the World o'Shrooms remains live with Rossi's rerun through Jan 7. Kay's Chartered Headhunting ended Dec 23, and no successor Chartered Headhunting banner has been officially announced. Mimino is a free event reward rather than a Headhunting banner.",
+      "upcoming": [
+        { "title": "The Pallid's End — Warfarin", "characterIds": ["ake:warfarin"], "date": "2027-01-07", "endDate": "2027-01-28" },
+        { "title": "The Pallid's End — Zhuang Fangyi rerun", "characterIds": ["ake:zhuang-fangyi"], "date": "2027-01-22", "endDate": "2027-02-12" },
+        { "title": "The Pallid's End — Namtch", "characterIds": ["ake:namtch"], "date": "2027-01-28" }
+      ],
+      "notes": "Meeting You in the World o'Shrooms remains live with Rossi's rerun through Jan 7. The official The Pallid's End announcement confirms the Jan 7 version launch and Warfarin and Namtch as new operators; the preview banner schedule places Warfarin Jan 7–28, Zhuang Fangyi's rerun Jan 22–Feb 12, and Namtch from Jan 28. Kay's Chartered Headhunting ended Dec 23. Mimino is a free event reward rather than a Headhunting banner.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Arknights-Endfield/archives/524215" },
         { "label": "Official site", "url": "https://endfield.gryphline.com/" }
@@ -127,7 +131,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1796907618/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-12-28",
+        "checkedAt": "2026-12-30",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
