@@ -3,7 +3,7 @@
 // so external tooling can parse this file without a JS engine.
 window.GACHA_DATA =
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2027-01-01",
   "games": [
     {
       "name": "Genshin Impact",
@@ -15,7 +15,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1072404907230060544/1797387758/1500x500",
         "sourceUrl": "https://x.com/GenshinImpact",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2027-01-01",
         "fallback": "assets/splash/genshin-impact.jpg",
         "position": "right center",
         "mobilePosition": "68% center"
@@ -44,7 +44,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1412998764701249542/1797994432/1500x500",
         "sourceUrl": "https://x.com/honkaistarrail",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2027-01-01",
         "fallback": "assets/splash/honkai-star-rail.jpg",
         "position": "right center",
         "mobilePosition": "52% center"
@@ -68,25 +68,24 @@ window.GACHA_DATA =
       "name": "Zenless Zone Zero",
       "short": "ZZZ",
       "characters": {"zzz:severian":"Severian Lowell","zzz:pheony":"Phoenix Reffaella","zzz:claret-flint":"Claret Flint","zzz:nangong-yu":"Nangong Yu","zzz:roxy-ifrita-pryce":"Roxy Ifrita Pryce","zzz:promeia":"Promeia","zzz:velina":"Velina","zzz:norma":"Norma","zzz:robin":"Robin","zzz:kafka":"Kafka","zzz:sunbringer":"Sunbringer"},
-      "version": "3.4 — Phase 1",
+      "version": "3.4 — Phase 2",
       "accent": "#f57c00",
       "icon": "icons/zzz.jpg",
       "artwork": {
-        "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1796176583/1500x500",
+        "url": "https://pbs.twimg.com/profile_banners/1508387670208270343/1798601034/1500x500",
         "sourceUrl": "https://x.com/ZZZ_EN",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2027-01-01",
         "fallback": "assets/splash/zenless-zone-zero.jpg",
         "position": "right center",
         "mobilePosition": "72% center"
       },
       "banners": [
         { "title": "v3.4 — Sunbringer (new Void Hunter; Signal Search)", "characterIds": ["zzz:sunbringer"], "start": "2026-12-02", "end": "2027-01-12" },
-        { "title": "v3.4 — Robin (Honkai: Star Rail collaboration; free login reward and Signal Search)", "characterIds": ["zzz:robin"], "collab": true, "start": "2026-12-02", "end": "2027-01-12" }
+        { "title": "v3.4 — Robin (Honkai: Star Rail collaboration; free login reward and Signal Search)", "characterIds": ["zzz:robin"], "collab": true, "start": "2026-12-02", "end": "2027-01-12" },
+        { "title": "v3.4 Phase 2 — Kafka (Honkai: Star Rail collaboration; limited Signal Search)", "characterIds": ["zzz:kafka"], "collab": true, "start": "2027-01-01", "end": "2027-01-21" }
       ],
-      "upcoming": [
-        { "title": "v3.4 Phase 2 — Kafka (Honkai: Star Rail collaboration; limited Signal Search)", "characterIds": ["zzz:kafka"], "collab": true, "date": "2027-01-01", "endDate": "2027-01-21" }
-      ],
-      "notes": "Version 3.4 Phase 1 is live from Dec 2 with Sunbringer and Robin; their Signal Searches run through Jan 12, and Robin is also granted as a login reward. Phoenix retains her existing character ID (previously leaked as Pheony). Kafka's collaboration Signal Search runs Jan 1–21 in the overlapping Phase 2 schedule.",
+      "upcoming": [],
+      "notes": "Version 3.4 Phase 1 is live from Dec 2 with Sunbringer and Robin; their Signal Searches run through Jan 12, and Robin is also granted as a login reward. Phoenix retains her existing character ID (previously leaked as Pheony). Kafka's collaboration Signal Search is live Jan 1–21 in Phase 2 per the official announcement.",
       "links": [
         { "label": "Game8 banners", "url": "https://game8.co/games/Zenless-Zone-Zero/archives/435687" },
         { "label": "Official news", "url": "https://zenless.hoyoverse.com/m/en-us/news" }
@@ -102,7 +101,7 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1501126821727059969/1798544364/1500x500",
         "sourceUrl": "https://x.com/AKEndfield",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2027-01-01",
         "fallback": "assets/splash/arknights-endfield.jpg",
         "position": "right center",
         "mobilePosition": "38% center"
@@ -131,18 +130,17 @@ window.GACHA_DATA =
       "artwork": {
         "url": "https://pbs.twimg.com/profile_banners/1801169021758517248/1796907618/1500x500",
         "sourceUrl": "https://x.com/GFL2EXILIUM_EN",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2027-01-01",
         "fallback": "assets/splash/girls-frontline-2.jpg",
         "position": "right center",
         "mobilePosition": "62% center"
       },
       "banners": [
-        { "title": "Asteria + Sharkry + Nagant", "characterIds": ["gfl2:asteria","gfl2:sharkry","gfl2:nagant"], "start": "2026-12-10", "end": "2026-12-30" }
+        { "title": "Asteria + Sharkry + Nagant", "characterIds": ["gfl2:asteria","gfl2:sharkry","gfl2:nagant"], "start": "2026-12-10", "end": "2026-12-30" },
+        { "title": "Cecilia + Mityl + Centaureissi", "characterIds": ["gfl2:cecilia","gfl2:mityl","gfl2:centaureissi"], "start": "2026-12-31", "end": "2027-01-20" }
       ],
-      "upcoming": [
-        { "title": "Cecilia + Mityl + Centaureissi", "characterIds": ["gfl2:cecilia","gfl2:mityl","gfl2:centaureissi"], "date": "2026-12-31", "endDate": "2027-01-20" }
-      ],
-      "notes": "Asteria + Sharkry + Nagant remain live on Global through Dec 30. The fresh GFL2.help Global digest and official Global announcements now confirm Cecilia + Mityl + Centaureissi for Dec 31–Jan 20. The digest still disagrees with the newer official Global announcement on the current companion lineup; Sharkry + Nagant remain the last-known-good verified companions. No CN ordering or identities were used.",
+      "upcoming": [],
+      "notes": "Cecilia + Mityl + Centaureissi is live on Global from Dec 31 through Jan 20, as confirmed by the fresh GFL2.help Global digest and official Global announcements. The digest disagrees with the newer official Global announcement on the current companion lineup for the prior phase; the expired Asteria + Sharkry + Nagant record is retained unchanged. No CN ordering or identities were used.",
       "links": [
         { "label": "GFL2.help banners", "url": "https://gfl2.help/en/banners" }
       ]
